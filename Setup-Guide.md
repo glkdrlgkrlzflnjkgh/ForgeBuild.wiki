@@ -4,7 +4,7 @@ First things first, obviously. you need to actually install ForgeBuild.
 
 clone the repository: `gh repo clone /glkdrlgkrlzflnjkgh/ForgeBuild/`
 
-create your first project! run the following (these instructions are windows+PowerShell only!)
+its now time to **create your first project!** run the following (these instructions are windows+PowerShell only!)
 
 1. `mkdir <your project folder name>`
 2. `cd <your project folder name>`

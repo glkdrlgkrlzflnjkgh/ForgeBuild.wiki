@@ -1,14 +1,28 @@
-# Getting started
+🚀 Getting Started with ForgeBuild
+ForgeBuild is a Python‑based build system for C++ projects. Follow these steps to install and set up your first project.
 
-First things first, obviously. you need to actually install ForgeBuild.
+1. Install ForgeBuild
+Clone the repository to your local machine:
+gh repo clone glkdrlgkrlzflnjkgh/ForgeBuild
+cd ForgeBuild
 
-clone the repository: `gh repo clone /glkdrlgkrlzflnjkgh/ForgeBuild/`
 
-check if ForgeBuild has detected G++ or Clang++ on your computer: `python c:/path/to/forgebuild.py --check`
 
-its now time to **create your first project!** run the following (these instructions are windows+PowerShell only!)
+2. Verify Compiler Detection
+Check if ForgeBuild detects G++ or Clang++ on your system:
+python C:/path/to/forgebuild.py --check
 
-1. `mkdir <your project folder name>`
-2. `cd <your project folder name>`
-3. `py c:/path/to/forgebuild.py -- init`
-4. congrats! you have setup your first forgebuild project!
+
+If successful, ForgeBuild will confirm which compiler is available.
+
+3. Create Your First Project (Windows + PowerShell)
+Run the following commands to initialize a new project:
+mkdir <your-project-folder>
+cd <your-project-folder>
+py C:/path/to/forgebuild.py --init
+
+
+
+4. Success!
+🎉 Congratulations — you’ve set up your first ForgeBuild project!
+You can now start adding C++ source files and let ForgeBuild handle the build process.

@@ -9,11 +9,11 @@ cd ForgeBuild
 
 
 2. Verify Compiler Detection
-Check if ForgeBuild detects G++ or Clang++ on your system:
+Check if ForgeBuild detects Clang++
 python C:/path/to/forgebuild.py --check
 
 
-If successful, ForgeBuild will confirm which compiler is available.
+If successful, ForgeBuild will confirm if the compiler is available.
 
 3. Create Your First Project (Windows + PowerShell)
 Run the following commands to initialize a new project:
